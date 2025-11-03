@@ -1,0 +1,82 @@
+
+
+*{
+    background-color: rgb(191, 116, 87);
+}
+/* .btn{
+
+} */
+a{
+    direction: none;
+}
+
+
+.navbar{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+
+}
+.navbar .nav-logo{
+    text-decoration-line: none;
+    color: white;
+    display: flex;
+}
+.navbar .nav-logo .logo-img{
+    height: 100px;
+
+  
+}
+.navbar .nav-menu{
+    display: flex;
+    
+
+}
+
+.navbar .nav-menu .nav-item .nav-link{
+   text-decoration-line: none;
+    color: white;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-menu .nav-item .nav-link:hover{
+   background-color: darkkhaki;
+   border-radius: 30px;
+   border:3px solid azure;
+
+
+}
+
+section {
+    color: aliceblue;
+}
+
+.header{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
